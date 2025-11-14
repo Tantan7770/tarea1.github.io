@@ -1,0 +1,86 @@
+.about-container {
+  padding-top: 70px;
+}
+
+.about-hero {
+  background: #1f547e;
+  color: white;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.about-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.about-hero p {
+  font-size: 1.3rem;
+  opacity: 0.9;
+}
+
+.content-section {
+  padding: 80px 0;
+  background-color: #f8f9fa;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.text-content h2 {
+  color: #2c3e50;
+  margin: 2rem 0 1rem 0;
+  font-size: 1.8rem;
+}
+
+.text-content h2:first-child {
+  margin-top: 0;
+}
+
+.text-content p {
+  line-height: 1.8;
+  color: #555;
+  font-size: 1.1rem;
+}
+
+.image-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.info-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-5px);
+}
+
+.info-card h3 {
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+  font-size: 1.3rem;
+}
+
+.info-card p {
+  color: #e74c3c;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 0;
+}
